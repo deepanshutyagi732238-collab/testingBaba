@@ -1,0 +1,8 @@
+
+<suite name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="tests.checkboxtest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

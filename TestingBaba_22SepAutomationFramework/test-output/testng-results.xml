@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-08T12:23:02 IST" name="Default suite" finished-at="2026-04-08T12:23:18 IST" duration-ms="16443">
+    <groups>
+    </groups>
+    <test started-at="2026-04-08T12:23:02 IST" name="Default test" finished-at="2026-04-08T12:23:18 IST" duration-ms="16443">
+      <class name="tests.UploadDownloadTest">
+        <test-method is-config="true" signature="setupbrowser()[pri:0, instance:tests.UploadDownloadTest@71809907]" started-at="2026-04-08T12:23:02 IST" name="setupbrowser" finished-at="2026-04-08T12:23:06 IST" duration-ms="3472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupbrowser -->
+        <test-method signature="clickonclose()[pri:0, instance:tests.UploadDownloadTest@71809907]" started-at="2026-04-08T12:23:06 IST" name="clickonclose" finished-at="2026-04-08T12:23:08 IST" duration-ms="2083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonclose -->
+        <test-method signature="clickonpractice()[pri:1, instance:tests.UploadDownloadTest@71809907]" started-at="2026-04-08T12:23:08 IST" name="clickonpractice" finished-at="2026-04-08T12:23:11 IST" duration-ms="3631" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonpractice -->
+        <test-method signature="clickonelements()[pri:2, instance:tests.UploadDownloadTest@71809907]" started-at="2026-04-08T12:23:11 IST" name="clickonelements" finished-at="2026-04-08T12:23:13 IST" duration-ms="2077" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonelements -->
+        <test-method signature="clickonuploadbtn()[pri:3, instance:tests.UploadDownloadTest@71809907]" started-at="2026-04-08T12:23:13 IST" name="clickonuploadbtn" finished-at="2026-04-08T12:23:15 IST" duration-ms="2070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonuploadbtn -->
+        <test-method signature="clickondownloadbtn()[pri:4, instance:tests.UploadDownloadTest@71809907]" started-at="2026-04-08T12:23:15 IST" name="clickondownloadbtn" finished-at="2026-04-08T12:23:18 IST" duration-ms="3087" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickondownloadbtn -->
+      </class> <!-- tests.UploadDownloadTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
